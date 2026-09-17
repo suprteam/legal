@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>StepUnlock — Privacy Policy</title>
+<style>
+  :root {
+    --canvas: #FAF7F2;
+    --surface: #FFFFFF;
+    --border: #E5DFD4;
+    --ink: #1E1B18;
+    --ink-secondary: #5C564E;
+    --accent: #5B45C4;
+    --accent-amber: #96590F;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--canvas);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 48px 24px 96px; }
+  a { color: var(--accent); }
+  h1 { font-size: 28px; margin-bottom: 4px; }
+  h2 { font-size: 19px; margin-top: 40px; border-bottom: 1px solid var(--border); padding-bottom: 8px; }
+  h3 { font-size: 16px; margin-top: 24px; color: var(--accent); }
+  .meta { color: var(--ink-secondary); font-size: 14px; margin-bottom: 32px; }
+  .callout {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--accent);
+    border-radius: 6px;
+    padding: 16px 20px;
+    margin: 20px 0;
+    font-size: 15px;
+  }
+  ul { padding-left: 22px; }
+  li { margin-bottom: 6px; }
+  code { background: var(--surface); border: 1px solid var(--border); border-radius: 4px; padding: 1px 6px; font-size: 0.9em; }
+  footer { margin-top: 56px; color: var(--ink-secondary); font-size: 13px; border-top: 1px solid var(--border); padding-top: 16px; }
+  .back { display: inline-block; margin-bottom: 24px; font-size: 14px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="../index.html">&larr; All policies</a>
+  <h1>StepUnlock Privacy Policy</h1>
+  <p class="meta">Effective date: 2026-09-17 &middot; Last updated: 2026-09-17</p>
+
+  <!-- SWAP-POINT: exact LLC name pending founder -->
+  <p>
+    StepUnlock ("StepUnlock," "we," "us," or "our") is developed and operated by
+    <strong>Supr Labs LLC</strong> ("the Company"). This Privacy Policy explains what
+    information StepUnlock collects, how it is used, and the choices you have. It applies
+    to the StepUnlock mobile app on Android and iOS.
+  </p>
+
+  <div class="callout">
+    StepUnlock is a screen-time and digital-wellbeing tool: you choose apps to keep behind
+    a deliberate barrier, and earn temporary access by completing a real-world activity
+    (like a short walk) inside StepUnlock. StepUnlock is built to work primarily
+    <strong>on your device</strong>, not on a server we control.
+  </div>
+
+  <h2>1. Information StepUnlock collects</h2>
+
+  <h3>1.1 App data stored on your device</h3>
+  <p>
+    Your Blocked Apps list, your activity/step progress toward a goal, your schedule and
+    settings, and your unlock history are stored locally in the app's on-device database.
+    StepUnlock does not upload this information to us. If you delete the app, this data is
+    deleted with it (subject to your device's own backup settings, which are controlled by
+    Apple or Google, not by us).
+  </p>
+
+  <h3>1.2 Optional local profile</h3>
+  <p>
+    StepUnlock lets you create an in-app profile (a name, email address, and password you
+    choose). This is a local, on-device profile only — as of this release, creating a
+    profile does not send this information to any server we operate; it is stored on your
+    device to personalize the app.
+  </p>
+
+  <h3>1.3 Android Accessibility Service — what it observes and what it does not</h3>
+  <p>
+    On Android, StepUnlock uses the Android <em>Accessibility Service</em> API for one
+    narrow purpose: to detect when you bring one of your own chosen Blocked Apps to the
+    foreground, so StepUnlock can show its own unlock screen over it. Specifically:
+  </p>
+  <ul>
+    <li>
+      StepUnlock's Accessibility Service reads only the <strong>package name of the app
+      currently in the foreground</strong> (e.g. that "Instagram" is the app you just
+      opened) and compares it against the list of apps you chose to block.
+    </li>
+    <li>
+      StepUnlock does <strong>not</strong> read the content of your screen, text you type,
+      messages, passwords, browsing history, or any data inside other apps.
+    </li>
+    <li>
+      StepUnlock does <strong>not</strong> tap, type, or take any action inside another
+      app on your behalf. It only presents StepUnlock's own unlock screen.
+    </li>
+    <li>
+      The foreground-app signal is used <strong>on your device, in the moment</strong>, to
+      decide whether to show your unlock screen. It is not stored beyond that moment,
+      is not transmitted off your device, and is not shared with any third party.
+    </li>
+    <li>
+      StepUnlock is not an accessibility tool for people with disabilities and is not
+      declared as one; the Accessibility Service is used solely for the app-blocking
+      function described above and requires your affirmative, in-app consent before it is
+      turned on. You can turn it off at any time in Android Settings.
+    </li>
+  </ul>
+
+  <h3>1.4 Physical activity / motion data</h3>
+  <p>
+    StepUnlock reads step-count and motion data from your device's built-in sensors (or,
+    on iOS, motion permissions) to calculate progress toward an activity goal. This data is
+    processed on your device to update your progress and is not transmitted off your device
+    by StepUnlock.
+  </p>
+
+  <h3>1.5 Subscriptions and purchases</h3>
+  <p>
+    Subscription purchases are handled by the Apple App Store or Google Play, and by our
+    subscription-management provider (Superwall). We receive your subscription status
+    (for example, that a subscription is active, trialing, or expired) so StepUnlock can
+    unlock Pro features. We do not receive or store your payment card details — Apple and
+    Google handle payment information directly.
+  </p>
+
+  <h3>1.6 Analytics and crash reporting</h3>
+  <p>
+    StepUnlock may use privacy-focused, self-hosted analytics (PostHog) and crash/error
+    reporting (via Sentry, reported to our self-hosted GlitchTip instance) to understand
+    which features are used (for example, whether onboarding was completed, whether a
+    paywall was shown, whether a purchase flow started) and to identify and fix bugs. These
+    events are limited to app-usage signals and technical diagnostics — such as device
+    type, OS version, and app version — and do <strong>not</strong> include the content of
+    other apps, Accessibility Service data, or your Blocked Apps list content. This data is
+    hosted on infrastructure we operate, not sold or shared with third-party advertisers.
+  </p>
+
+  <h3>1.7 What StepUnlock does not do</h3>
+  <ul>
+    <li>We do not sell your personal information.</li>
+    <li>We do not use the Accessibility Service to show you ads or track your activity in other apps.</li>
+    <li>We do not require an account to use StepUnlock's core blocking and unlock features.</li>
+  </ul>
+
+  <h2>2. How we use information</h2>
+  <p>
+    We use the information above to: operate StepUnlock's core blocking and unlock
+    features; process and validate your subscription; understand aggregate feature usage
+    so we can improve the app; diagnose and fix crashes and bugs; and respond to support
+    requests you send us.
+  </p>
+
+  <h2>3. Where your data lives</h2>
+  <p>
+    StepUnlock is local-first. The large majority of your data — your Blocked Apps, goals,
+    schedule, and unlock history — lives only on your device. Where a future version of
+    StepUnlock offers optional cross-device sync or backup, that feature will be off by
+    default and will require your explicit opt-in; this Policy will be updated before any
+    such feature is enabled.
+  </p>
+
+  <h2>4. Sharing of information</h2>
+  <p>We do not sell your personal information. We share limited information only with:</p>
+  <ul>
+    <li>Apple and Google, to process app purchases and subscriptions;</li>
+    <li>Superwall, our subscription-management provider, to determine your subscription status;</li>
+    <li>the self-hosted analytics and crash-reporting infrastructure described in §1.6, which we operate;</li>
+    <li>service providers who help us run the app, bound to confidentiality obligations; and</li>
+    <li>as required by law, or to protect the rights, safety, and property of StepUnlock, its users, or others.</li>
+  </ul>
+
+  <h2>5. Your rights (California / CCPA, EEA-UK / GDPR)</h2>
+  <p>
+    Depending on where you live, you may have the right to: know what personal information
+    we hold about you; request access to or a copy of it; request correction or deletion;
+    object to or restrict certain processing; and request data portability. We do not sell
+    personal information, so there is nothing to opt out of in that respect. To exercise
+    any of these rights, contact us at
+    <a href="mailto:heysuprs@gmail.com">heysuprs@gmail.com</a>. Because most StepUnlock
+    data lives only on your device, deleting the app or its local data from your device is
+    often the most direct way to delete it.
+  </p>
+
+  <h2>6. Children's privacy</h2>
+  <p>
+    StepUnlock is not directed to children under 13 (or the equivalent minimum age in your
+    region), and we do not knowingly collect personal information from children. If you
+    believe a child has provided us information, contact us and we will address it.
+  </p>
+
+  <h2>7. Security</h2>
+  <p>
+    We use reasonable technical and organizational measures to protect information. No
+    method of storage or transmission is 100% secure, and we cannot guarantee absolute
+    security.
+  </p>
+
+  <h2>8. No medical or behavior-change claims</h2>
+  <p>
+    StepUnlock is a general-wellness productivity and focus tool. It is not a medical
+    device and does not diagnose, treat, or guarantee any health or behavioral outcome.
+  </p>
+
+  <h2>9. Changes to this Policy</h2>
+  <p>
+    We may update this Privacy Policy from time to time. Material changes will be reflected
+    by updating the "Last updated" date above, and, where required by law, through
+    additional notice in the app.
+  </p>
+
+  <h2>10. Contact us</h2>
+  <p>
+    Questions about this Policy or your data can be sent to
+    <a href="mailto:heysuprs@gmail.com">heysuprs@gmail.com</a>.
+  </p>
+
+  <footer>
+    <!-- SWAP-POINT: exact LLC name pending founder -->
+    &copy; 2026 Supr Labs LLC. StepUnlock Privacy Policy.
+  </footer>
+</div>
+</body>
+</html>
