@@ -1,234 +1,66 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>StepUnlock — Privacy Policy</title>
-<style>
-  :root {
-    --canvas: #FAF7F2;
-    --surface: #FFFFFF;
-    --border: #E5DFD4;
-    --ink: #1E1B18;
-    --ink-secondary: #5C564E;
-    --accent: #5B45C4;
-    --accent-amber: #96590F;
-  }
-  * { box-sizing: border-box; }
-  body {
-    margin: 0;
-    background: var(--canvas);
-    color: var(--ink);
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-    line-height: 1.6;
-  }
-  .wrap { max-width: 760px; margin: 0 auto; padding: 48px 24px 96px; }
-  a { color: var(--accent); }
-  h1 { font-size: 28px; margin-bottom: 4px; }
-  h2 { font-size: 19px; margin-top: 40px; border-bottom: 1px solid var(--border); padding-bottom: 8px; }
-  h3 { font-size: 16px; margin-top: 24px; color: var(--accent); }
-  .meta { color: var(--ink-secondary); font-size: 14px; margin-bottom: 32px; }
-  .callout {
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-left: 4px solid var(--accent);
-    border-radius: 6px;
-    padding: 16px 20px;
-    margin: 20px 0;
-    font-size: 15px;
-  }
-  ul { padding-left: 22px; }
-  li { margin-bottom: 6px; }
-  code { background: var(--surface); border: 1px solid var(--border); border-radius: 4px; padding: 1px 6px; font-size: 0.9em; }
-  footer { margin-top: 56px; color: var(--ink-secondary); font-size: 13px; border-top: 1px solid var(--border); padding-top: 16px; }
-  .back { display: inline-block; margin-bottom: 24px; font-size: 14px; }
-</style>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>StepUnlock Privacy Policy — suprlabs</title>
+<link rel="stylesheet" href="styles.css">
 </head>
-<body>
-<div class="wrap">
-  <a class="back" href="../index.html">&larr; All policies</a>
-  <h1>StepUnlock Privacy Policy</h1>
-  <p class="meta">Effective date: 2026-09-17 &middot; Last updated: 2026-09-17</p>
-
-  <!-- SWAP-POINT: exact LLC name pending founder -->
-  <p>
-    StepUnlock ("StepUnlock," "we," "us," or "our") is developed and operated by
-    <strong>Supr Labs LLC</strong> ("the Company"). This Privacy Policy explains what
-    information StepUnlock collects, how it is used, and the choices you have. It applies
-    to the StepUnlock mobile app on Android and iOS.
-  </p>
-
-  <div class="callout">
-    StepUnlock is a screen-time and digital-wellbeing tool: you choose apps to keep behind
-    a deliberate barrier, and earn temporary access by completing a real-world activity
-    (like a short walk) inside StepUnlock. StepUnlock is built to work primarily
-    <strong>on your device</strong>, not on a server we control.
-  </div>
-
-  <h2>1. Information StepUnlock collects</h2>
-
-  <h3>1.1 App data stored on your device</h3>
-  <p>
-    Your Blocked Apps list, your activity/step progress toward a goal, your schedule and
-    settings, and your unlock history are stored locally in the app's on-device database.
-    StepUnlock does not upload this information to us. If you delete the app, this data is
-    deleted with it (subject to your device's own backup settings, which are controlled by
-    Apple or Google, not by us).
-  </p>
-
-  <h3>1.2 Optional local profile</h3>
-  <p>
-    StepUnlock lets you create an in-app profile (a name, email address, and password you
-    choose). This is a local, on-device profile only — as of this release, creating a
-    profile does not send this information to any server we operate; it is stored on your
-    device to personalize the app.
-  </p>
-
-  <h3>1.3 Android Accessibility Service — what it observes and what it does not</h3>
-  <p>
-    On Android, StepUnlock uses the Android <em>Accessibility Service</em> API for one
-    narrow purpose: to detect when you bring one of your own chosen Blocked Apps to the
-    foreground, so StepUnlock can show its own unlock screen over it. Specifically:
-  </p>
-  <ul>
-    <li>
-      StepUnlock's Accessibility Service reads only the <strong>package name of the app
-      currently in the foreground</strong> (e.g. that "Instagram" is the app you just
-      opened) and compares it against the list of apps you chose to block.
-    </li>
-    <li>
-      StepUnlock does <strong>not</strong> read the content of your screen, text you type,
-      messages, passwords, browsing history, or any data inside other apps.
-    </li>
-    <li>
-      StepUnlock does <strong>not</strong> tap, type, or take any action inside another
-      app on your behalf. It only presents StepUnlock's own unlock screen.
-    </li>
-    <li>
-      The foreground-app signal is used <strong>on your device, in the moment</strong>, to
-      decide whether to show your unlock screen. It is not stored beyond that moment,
-      is not transmitted off your device, and is not shared with any third party.
-    </li>
-    <li>
-      StepUnlock is not an accessibility tool for people with disabilities and is not
-      declared as one; the Accessibility Service is used solely for the app-blocking
-      function described above and requires your affirmative, in-app consent before it is
-      turned on. You can turn it off at any time in Android Settings.
-    </li>
-  </ul>
-
-  <h3>1.4 Physical activity / motion data</h3>
-  <p>
-    StepUnlock reads step-count and motion data from your device's built-in sensors (or,
-    on iOS, motion permissions) to calculate progress toward an activity goal. This data is
-    processed on your device to update your progress and is not transmitted off your device
-    by StepUnlock.
-  </p>
-
-  <h3>1.5 Subscriptions and purchases</h3>
-  <p>
-    Subscription purchases are handled by the Apple App Store or Google Play, and by our
-    subscription-management provider (Superwall). We receive your subscription status
-    (for example, that a subscription is active, trialing, or expired) so StepUnlock can
-    unlock Pro features. We do not receive or store your payment card details — Apple and
-    Google handle payment information directly.
-  </p>
-
-  <h3>1.6 Analytics and crash reporting</h3>
-  <p>
-    StepUnlock may use privacy-focused, self-hosted analytics (PostHog) and crash/error
-    reporting (via Sentry, reported to our self-hosted GlitchTip instance) to understand
-    which features are used (for example, whether onboarding was completed, whether a
-    paywall was shown, whether a purchase flow started) and to identify and fix bugs. These
-    events are limited to app-usage signals and technical diagnostics — such as device
-    type, OS version, and app version — and do <strong>not</strong> include the content of
-    other apps, Accessibility Service data, or your Blocked Apps list content. This data is
-    hosted on infrastructure we operate, not sold or shared with third-party advertisers.
-  </p>
-
-  <h3>1.7 What StepUnlock does not do</h3>
-  <ul>
-    <li>We do not sell your personal information.</li>
-    <li>We do not use the Accessibility Service to show you ads or track your activity in other apps.</li>
-    <li>We do not require an account to use StepUnlock's core blocking and unlock features.</li>
-  </ul>
-
-  <h2>2. How we use information</h2>
-  <p>
-    We use the information above to: operate StepUnlock's core blocking and unlock
-    features; process and validate your subscription; understand aggregate feature usage
-    so we can improve the app; diagnose and fix crashes and bugs; and respond to support
-    requests you send us.
-  </p>
-
-  <h2>3. Where your data lives</h2>
-  <p>
-    StepUnlock is local-first. The large majority of your data — your Blocked Apps, goals,
-    schedule, and unlock history — lives only on your device. Where a future version of
-    StepUnlock offers optional cross-device sync or backup, that feature will be off by
-    default and will require your explicit opt-in; this Policy will be updated before any
-    such feature is enabled.
-  </p>
-
-  <h2>4. Sharing of information</h2>
-  <p>We do not sell your personal information. We share limited information only with:</p>
-  <ul>
-    <li>Apple and Google, to process app purchases and subscriptions;</li>
-    <li>Superwall, our subscription-management provider, to determine your subscription status;</li>
-    <li>the self-hosted analytics and crash-reporting infrastructure described in §1.6, which we operate;</li>
-    <li>service providers who help us run the app, bound to confidentiality obligations; and</li>
-    <li>as required by law, or to protect the rights, safety, and property of StepUnlock, its users, or others.</li>
-  </ul>
-
-  <h2>5. Your rights (California / CCPA, EEA-UK / GDPR)</h2>
-  <p>
-    Depending on where you live, you may have the right to: know what personal information
-    we hold about you; request access to or a copy of it; request correction or deletion;
-    object to or restrict certain processing; and request data portability. We do not sell
-    personal information, so there is nothing to opt out of in that respect. To exercise
-    any of these rights, contact us at
-    <a href="mailto:heysuprs@gmail.com">heysuprs@gmail.com</a>. Because most StepUnlock
-    data lives only on your device, deleting the app or its local data from your device is
-    often the most direct way to delete it.
-  </p>
-
-  <h2>6. Children's privacy</h2>
-  <p>
-    StepUnlock is not directed to children under 13 (or the equivalent minimum age in your
-    region), and we do not knowingly collect personal information from children. If you
-    believe a child has provided us information, contact us and we will address it.
-  </p>
-
-  <h2>7. Security</h2>
-  <p>
-    We use reasonable technical and organizational measures to protect information. No
-    method of storage or transmission is 100% secure, and we cannot guarantee absolute
-    security.
-  </p>
-
-  <h2>8. No medical or behavior-change claims</h2>
-  <p>
-    StepUnlock is a general-wellness productivity and focus tool. It is not a medical
-    device and does not diagnose, treat, or guarantee any health or behavioral outcome.
-  </p>
-
-  <h2>9. Changes to this Policy</h2>
-  <p>
-    We may update this Privacy Policy from time to time. Material changes will be reflected
-    by updating the "Last updated" date above, and, where required by law, through
-    additional notice in the app.
-  </p>
-
-  <h2>10. Contact us</h2>
-  <p>
-    Questions about this Policy or your data can be sent to
-    <a href="mailto:heysuprs@gmail.com">heysuprs@gmail.com</a>.
-  </p>
-
-  <footer>
-    <!-- SWAP-POINT: exact LLC name pending founder -->
-    &copy; 2026 Supr Labs LLC. StepUnlock Privacy Policy.
-  </footer>
-</div>
+<body id="top">
+<main class="container page-head"><article class="prose">
+<a href="index.html">← Policies</a>
+<h1>StepUnlock Privacy Policy</h1>
+<p><em>Effective December 4, 2026.</em></p>
+<h2>Intro scope</h2>
+<p>This policy explains what data we collect, how we use it, and what choices you have. It applies to how we handle your data when you use our services.</p>
+<h2>Information we collect</h2>
+<p>What we collect depends on the app and the features you use. It may include:</p>
+<ul><li>Account information. If you create an account or sign in (for example with Apple or Google), your name, email address and sign-in identifier. You are responsible for keeping your account information correct and up to date.</li><li>Content and activity you enter. Information you add in the app, such as goals, settings, workouts, steps, game progress and other activity.</li><li>Health and fitness information. In health and fitness apps, and only with your permission, information such as activity, steps, workouts or body measurements, including from Apple Health or Health Connect. We use it only to provide and improve the features you use; we do not use it for advertising and we do not sell it. See our Consumer Health Data Privacy Notice where one applies.</li><li>Camera and photos. If a feature uses your camera or photos, we access them only with your permission and only to provide that feature. In our health and fitness apps, camera images and video stay on your device and are not sent to our servers. We may send non-personal information derived from them on your device, such as pose-tracking and form-adherence data, to our servers to provide and improve the feature.</li><li>Purchase information. Subscription and purchase status, product, price, transaction identifiers and trial status, received from Apple, Google and our subscription and paywall providers (such as RevenueCat and Superwall). We do not receive your full card number.</li><li>Device and usage information. Device model, operating system, app version, language, time zone, IP address, app and device identifiers, crash and performance data (for example through Sentry), and how you use the app's features.</li><li>Advertising identifiers. In apps that show ads, the advertising identifier of your device (on iOS, only if you allow tracking).</li><li>Location. Approximate location derived from your IP address. We collect precise location only if an app clearly asks for it for a specific feature and you allow it; you can change this in your device settings.</li><li>Support communications. What you send us when you contact support, take part in surveys or report a problem.</li><li>Information from third parties. Information from sign-in providers, app stores, and our analytics, attribution and advertising partners, who may collect it through our Services under their own privacy policies. A list of the third parties that operate in our Services is available on request.</li><li>Cookies, SDKs and similar technologies. On our websites and in our apps we and our partners may use cookies, software development kits (SDKs) and similar technologies. Some are necessary to provide the Services; others help us understand and improve the Services or, in apps that show ads, show and measure ads. See "User rights" for how to opt out of targeted advertising.</li></ul>
+<h2>How we use your data</h2>
+<p>Having accurate information about you permits us to provide you and all other users with a smooth, efficient, and customized experience.</p>
+<p>We use information for various purposes, for example - provide, maintain &amp; improve our services, develop new services, to run the services, advertisements, provide features users ask for directly or indirectly, process purchases, keep things safe, fix problems, promotions, communications, understand how the app is used so we can improve it, and talk with you about support.</p>
+<p>Where the law requires a legal basis (for example in the EEA or UK), we rely on providing the Services you asked for, our legitimate interests in running and improving them, legal obligations, and your consent where we ask for it.</p>
+<h2>Sharing service providers</h2>
+<p>We may share the categories of personal information above:</p>
+<ul><li>With service providers who help us run the Services, such as hosting and storage, analytics, crash reporting, subscription management, payments, customer support and marketing. They may use the information only to provide their services to us.</li><li>With advertising partners, in apps that show ads (see "Advertising").</li><li>With our affiliates, under this policy.</li><li>When required by law, or to protect the rights, safety and security of our users, the public or us.</li><li>In connection with a merger, acquisition or other business transaction.</li><li>With your consent or at your request, including when you use social sharing features.</li></ul>
+<p>Our service providers store information primarily in the United States.</p>
+<h2>Sale and sharing</h2>
+<p>We do not sell personal information for money. In apps that show personalized ads, our advertising partners' use of device identifiers may count as "selling" or "sharing" personal information, or "targeted advertising", under some US state laws; you can opt out as described in "User rights". We do not sell health data or use it for advertising.</p>
+<h2>Analytics </h2>
+<p>We may use analytics and similar technologies to understand how the app is used. Where the law requires it, we ask for your choice, and you can change it in the app settings or your device.</p>
+<h2>Advertising</h2>
+<p>If the app shows ads, our advertising partners may use data available to them e.g. device identifiers to show and measure them. You can limit personalized ads in your device settings.</p>
+<h2>Third party links</h2>
+<p>Our Services may contain links to other third-party sites that are not operated by us. If you click on such links, you will be guided to that third party's site. Please try to review the privacy policy first before visiting. We have no control over any content on such sites.</p>
+<h2>Retention</h2>
+<p>We keep information only as long as we need it for the business purposes or as the law requires, after that period, we then delete or anonymise it.</p>
+<h2>Security</h2>
+<p>We use reasonable technical and organizational safeguards designed to protect your information.</p>
+<h2>User rights</h2>
+<p>You can export or delete your information, often in the apps or websites settings sections.</p>
+<p>You have the right to correct your data, have your data deleted, object and/or restrict how we use or share your data.</p>
+<p>You also have the right to withdraw consent where you have previously given your consent to the processing of your personal information, for example by turning off camera access in your mobile device settings. This will not affect any data processed before such withdrawal.</p>
+<p>To make a request, use the options in the app settings where available, or email support@suprlabs.app. We may need to verify your identity before acting on a request, and we will respond within the time the law requires. If we decline your request, you may appeal by replying to our decision, and we will review it.</p>
+<p>You have the right to opt-out of targeted advertising. To provide you with better tailored ads in apps/games, we use third-party advertising networks and their partners. To do so they use personal and non-personal information such as advertising identifiers, such as the Android advertising ID and/or Apple's ID for advertising (IDFA), and/or other tracking technologies to enable and optimize this advertising procedure. You can opt-out from personalized advertisement experience, through the following ways designated by the device provider e.g. "Allow Apps to Request to Track” for iOS devices, and  "Opt out of Ads Personalization” or "Delete advertising ID" for Android Devices.</p>
+<p>After opting out, advertising networks will consider this choice as a withdrawal of consent to personalized advertisement experience and they will show contextual advertisements and not personalized advertisements based on your interests. Note: Regardless of your choice and/or your device settings, you may continue to see non-customized advertising and you may continue to receive personalized ads from our third-party ad networks that obtain your consent on other apps and/or websites.</p>
+<h2>US state rights</h2>
+<p>If you live in California or another US state with a privacy law, you have the rights below. To make a request or appeal a decision, see "User rights" above. You may use an authorized agent to make a request for you.</p>
+<ul><li><strong>California:</strong> you have the right to know, access, delete and correct your personal information, to opt out of its sale or sharing, to limit the use of sensitive personal information, and to not be discriminated against for using these rights.</li><li><strong>Colorado, Connecticut, Delaware, Indiana, Kentucky, Maryland, Minnesota, Montana, Nebraska, New Hampshire, New Jersey, Oregon, Rhode Island, Tennessee, Texas and Virginia:</strong> you have the right to access, correct, delete and get a portable copy of your personal information, and to opt out of targeted advertising, its sale and profiling.</li><li><strong>Iowa and Utah:</strong> you have the right to access, delete and get a portable copy of your personal information, and to opt out of targeted advertising and its sale.</li></ul>
+<p>Notice at collection: in the last 12 months we collected these categories, for the purposes in "How we use your data" (what applies depends on the app):</p>
+<ul><li>Identifiers</li><li>Commercial information</li><li>Internet or other electronic network activity</li><li>Approximate geolocation</li><li>Sensitive personal information: health and fitness information (health and fitness apps only)</li></ul>
+<p>In apps that show personalized ads, identifiers, network activity and approximate geolocation may be "sold" or "shared" for advertising; health information never is. We keep each category as described in "Retention".</p>
+<h2>GDPR rights</h2>
+<p>Supr Labs LLC is the controller of your personal information. If you're in the EEA, UK or similar region, you also have rights to restrict or object to processing, to portability, to withdraw consent, and to complain to your local data protection authority.</p>
+<h2>International transfers</h2>
+<p>We're based in the United States and your information may be processed there or in other countries. Where required, we use appropriate safeguards for those transfers.</p>
+<h2>Children's privacy</h2>
+<p>StepUnlock isn't meant for children under 13. If you think a child has given us information accidentally, email support@suprlabs.app and we'll delete it.</p>
+<h2>Do not track</h2>
+<p>Where the law requires it, we comply with privacy signals your browser or device sends. Some browsers' Do Not Track settings don't have a common standard we can follow.</p>
+<h2>Changes to policy</h2>
+<p>We may update this policy anytime. When we make important changes we'll let you know before they take effect, and we'll update the date at the top. Where the law requires it, we'll ask for your consent.</p>
+<h2>Contact</h2>
+<p>Questions about privacy? Email support@suprlabs.app or write to Supr Labs LLC, 28 Spring St, Princeton, NJ 08542.</p>
+</article></main>
 </body>
 </html>
